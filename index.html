@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SVG Label Clipper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<input type="file" id="svgInput" accept=".svg">
+
+<svg
+  id="rootSvg"
+  width="837"
+  height="244"
+  viewBox="0 0 837 244"
+  xmlns="http://www.w3.org/2000/svg"
+>
+
+  <defs>
+    <!-- LABEL SHAPE -->
+    <clipPath id="labelClip">
+      <path
+        d="M1.37,162.42L73.32,242.27C283.84,56.41,576.84,75.5,764.01,242.27L835.96,162.42C597.61,-50.29,240.85,-53.15,1.37,162.42Z"
+      />
+    </clipPath>
+  </defs>
+
+  <!-- BACKGROUND -->
+  <rect
+    width="837"
+    height="244"
+    fill="#ffffff"
+    clip-path="url(#labelClip)"
+  />
+
+  <!-- UPLOADED SVG -->
+  <g id="content" clip-path="url(#labelClip)"></g>
+
+  <!-- OUTLINE (optional, remove for final KLD) -->
+  <path
+    d="M1.37,162.42L73.32,242.27C283.84,56.41,576.84,75.5,764.01,242.27L835.96,162.42C597.61,-50.29,240.85,-53.15,1.37,162.42Z"
+    fill="none"
+    stroke="black"
+    stroke-width="1"
+  />
+
+</svg>
+
+<button id="exportSvg">Export SVG</button>
+
+<script src="script.js"></script>
+</body>
+</html>

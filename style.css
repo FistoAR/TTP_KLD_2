@@ -1,0 +1,13 @@
+body {
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+input, button {
+  margin-bottom: 12px;
+  display: block;
+}
+
+svg {
+  border: 1px solid #ccc;
+}
